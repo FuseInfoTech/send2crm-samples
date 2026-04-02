@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Visitor__c</fullName>
+    <description>The Send2CRM Visitor who viewed the page.</description>
+    <inlineHelpText>The Send2CRM Visitor who viewed the page.</inlineHelpText>
+    <label>Visitor</label>
+    <referenceTo>send2crm__s2cVisitor__c</referenceTo>
+    <relationshipLabel>Website Page Views</relationshipLabel>
+    <relationshipName>Website_Page_Views</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

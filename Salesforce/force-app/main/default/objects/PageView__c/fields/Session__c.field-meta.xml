@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Session__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>References the Send2CRM Session where the page was viewed, if still available in Salesforce.</description>
+    <inlineHelpText>References the Send2CRM Session where the page was viewed, if still available in Salesforce.</inlineHelpText>
+    <label>Session</label>
+    <referenceTo>send2crm__s2cSession__c</referenceTo>
+    <relationshipLabel>Website Page Views</relationshipLabel>
+    <relationshipName>Website_Page_Views</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>
